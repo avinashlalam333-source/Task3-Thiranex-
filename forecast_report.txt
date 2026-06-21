@@ -1,0 +1,16 @@
+
+PREDICTIVE ANALYTICS REPORT
+
+Total Records: 421570
+
+Model Used:
+Linear Regression
+
+R2 Score:
+0.0000
+
+Mean Absolute Error:
+15161.45
+
+Forecast Generated:
+30 Future Days

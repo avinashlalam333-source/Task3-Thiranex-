@@ -1,0 +1,18 @@
+PS C:\Users\admin\OneDrive\Desktop\A-T3(Thiranex)> python sales_forecasting.py
+Original Shape: (421570, 5)
+
+PREDICTIVE ANALYTICS REPORT
+
+Total Records: 421570
+
+Model Used:
+Linear Regression
+
+R2 Score:
+0.0000
+
+Mean Absolute Error:
+15161.45
+
+Forecast Generated:
+30 Future Days
